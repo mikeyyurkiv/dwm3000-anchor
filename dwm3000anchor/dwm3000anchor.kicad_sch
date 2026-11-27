@@ -4733,6 +4733,18 @@
 		(uuid "2a4d391b-3256-46b7-a8ff-6bd166158933")
 	)
 	(junction
+		(at 115.57 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2b7e907c-9b2e-4dd6-ac88-82dfe62b691e")
+	)
+	(junction
+		(at 115.57 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2e97214c-e1b2-4f22-81b1-2e7372690327")
+	)
+	(junction
 		(at 262.89 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4857,12 +4869,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "af5edcbd-efe1-4b5a-89dd-78f345bf674f")
-	)
-	(junction
-		(at 115.57 40.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b73d3a64-c1b3-4d81-a887-52a7a35f89b8")
 	)
 	(junction
 		(at 134.62 128.27)
@@ -5384,7 +5390,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 46.99) (xy 115.57 40.64)
+			(xy 115.57 55.88) (xy 115.57 48.26)
 		)
 		(stroke
 			(width 0)
@@ -6014,6 +6020,16 @@
 	)
 	(wire
 		(pts
+			(xy 115.57 48.26) (xy 115.57 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92925be7-a315-476d-9e79-f9152fe8a274")
+	)
+	(wire
+		(pts
 			(xy 187.96 72.39) (xy 179.07 69.85)
 		)
 		(stroke
@@ -6444,6 +6460,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 48.26) (xy 115.57 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d29a4c06-be17-48ef-9829-6636d19900ca")
+	)
+	(wire
+		(pts
 			(xy 64.77 173.99) (xy 64.77 175.26)
 		)
 		(stroke
@@ -6693,7 +6719,7 @@
 		(uuid "287f5b61-fa7a-43c2-ac9c-db5c562e5878")
 	)
 	(label "esp3v3"
-		(at 115.57 46.99 90)
+		(at 115.57 55.88 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7056,6 +7082,86 @@
 			(project "dwm3000anchor"
 				(path "/7665fb99-0a43-4801-8529-aa715f592d0c"
 					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 110.49 48.26 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0a07758a-610d-4a13-ab13-89ba596b97d5")
+		(property "Reference" "C17"
+			(at 110.49 55.88 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10u"
+			(at 110.49 53.34 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 106.68 49.2252 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 110.49 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4eae4a16-a23d-4f1a-9e0f-f1717a0757ec")
+		)
+		(pin "1"
+			(uuid "d167f76d-9a8d-4231-96be-140dd308efdb")
+		)
+		(instances
+			(project "dwm3000anchor"
+				(path "/7665fb99-0a43-4801-8529-aa715f592d0c"
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -8016,6 +8122,84 @@
 			(project "dwm3000anchor"
 				(path "/7665fb99-0a43-4801-8529-aa715f592d0c"
 					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 106.68 48.26 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "25b04cf3-db36-46bf-8fe9-161e8aeaea82")
+		(property "Reference" "#PWR030"
+			(at 106.68 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 106.68 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 106.68 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 106.68 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dfa3b325-7fdd-4e7d-b880-d367ca87b0c6")
+		)
+		(instances
+			(project "dwm3000anchor"
+				(path "/7665fb99-0a43-4801-8529-aa715f592d0c"
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
